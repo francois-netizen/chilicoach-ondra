@@ -1,0 +1,9 @@
+{
+  "name": "chilicoach-ondra",
+  "version": "1.0.0",
+  "description": "ChiliCoach — structural dynamics coaching companion (Ondra)",
+  "author": {
+    "name": "François Beausoleil",
+    "email": "francois@chilipiper.com"
+  }
+}
